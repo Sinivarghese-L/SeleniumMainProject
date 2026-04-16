@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Users\hp\eclipse-workspace\JustDent\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">25 methods, 3 failed,   22 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Blogtest" class="method navigator-link" hash-for-method="Blogtitletest">Blogtitletest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Medicaltourismtest" class="method navigator-link" hash-for-method="Medicaltitletest">Medicaltitletest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Abouttest" class="method navigator-link" hash-for-method="titletest">titletest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Blogtest" class="method navigator-link" hash-for-method="Blogurrlverification">Blogurrlverification</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Contactustest" class="method navigator-link" hash-for-method="Contactaddress">Contactaddress</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Contactustest" class="method navigator-link" hash-for-method="Contacttext">Contacttext</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="Emailcontact">Emailcontact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Abouttest" class="method navigator-link" hash-for-method="Lasertextdetails">Lasertextdetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Abouttest" class="method navigator-link" hash-for-method="Lasertreatment">Lasertreatment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Medicaltourismtest" class="method navigator-link" hash-for-method="Medicalurrlverification">Medicalurrlverification</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="RootcanalTitiletext">RootcanalTitiletext</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Hometest" class="method navigator-link" hash-for-method="aboutbutton">aboutbutton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="blogpageclick">blogpageclick</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Blogtest" class="method navigator-link" hash-for-method="contactclick">contactclick</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Contactustest" class="method navigator-link" hash-for-method="contactphone">contactphone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="contacttreatment">contacttreatment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Hometest" class="method navigator-link" hash-for-method="link">link</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Hometest" class="method navigator-link" hash-for-method="logodisplay">logodisplay</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="medicalclick">medicalclick</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Abouttest" class="method navigator-link" hash-for-method="search">search</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Abouttest" class="method navigator-link" hash-for-method="serviceclick">serviceclick</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Servicetest" class="method navigator-link" hash-for-method="servicemenu">servicemenu</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Hometest" class="method navigator-link" hash-for-method="titletest">titletest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Contactustest" class="method navigator-link" hash-for-method="titletest">titletest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Testpkg.Hometest" class="method navigator-link" hash-for-method="whatsappbutton">whatsappbutton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">Testpkg.Medicaltourismtest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Medicaltitletest">
+                  </a> <!-- Medicaltitletest -->
+                  <span class="method-name">Medicaltitletest</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected:&lt;Contact us – Just Dental | find more reasons to smile&gt; but was:&lt;MedicalTourism | find more reasons to smile – multispeciality dental clinic and orthodontic centre&gt;
+	at Testpkg.Medicaltourismtest.Medicaltitletest(Medicaltourismtest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">Testpkg.Blogtest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Blogtitletest">
+                  </a> <!-- Blogtitletest -->
+                  <span class="method-name">Blogtitletest</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected:&lt;Contact us – Just Dental | find more reasons to smile&gt; but was:&lt;Blog | find more reasons to smile – multispeciality dental clinic and orthodontic centre&gt;
+	at Testpkg.Blogtest.Blogtitletest(Blogtest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">Testpkg.Abouttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="titletest">
+                  </a> <!-- titletest -->
+                  <span class="method-name">titletest</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [About Us] but found [Blog]
+	at Pagepkg.Aboutpage.abouttext(Aboutpage.java:37)
+	at Testpkg.Abouttest.titletest(Abouttest.java:14)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Medicaltourismtest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Medicalurrlverification">
+                  </a> <!-- Medicalurrlverification -->
+                  <span class="method-name">Medicalurrlverification</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Contactustest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Contactaddress">
+                  </a> <!-- Contactaddress -->
+                  <span class="method-name">Contactaddress</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Contacttext">
+                  </a> <!-- Contacttext -->
+                  <span class="method-name">Contacttext</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="contactphone">
+                  </a> <!-- contactphone -->
+                  <span class="method-name">contactphone</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="titletest">
+                  </a> <!-- titletest -->
+                  <span class="method-name">titletest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Blogtest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Blogurrlverification">
+                  </a> <!-- Blogurrlverification -->
+                  <span class="method-name">Blogurrlverification</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="contactclick">
+                  </a> <!-- contactclick -->
+                  <span class="method-name">contactclick</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Abouttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Lasertextdetails">
+                  </a> <!-- Lasertextdetails -->
+                  <span class="method-name">Lasertextdetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Lasertreatment">
+                  </a> <!-- Lasertreatment -->
+                  <span class="method-name">Lasertreatment</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="search">
+                  </a> <!-- search -->
+                  <span class="method-name">search</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="serviceclick">
+                  </a> <!-- serviceclick -->
+                  <span class="method-name">serviceclick</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Servicetest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Emailcontact">
+                  </a> <!-- Emailcontact -->
+                  <span class="method-name">Emailcontact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="RootcanalTitiletext">
+                  </a> <!-- RootcanalTitiletext -->
+                  <span class="method-name">RootcanalTitiletext</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="blogpageclick">
+                  </a> <!-- blogpageclick -->
+                  <span class="method-name">blogpageclick</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="contacttreatment">
+                  </a> <!-- contacttreatment -->
+                  <span class="method-name">contacttreatment</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="medicalclick">
+                  </a> <!-- medicalclick -->
+                  <span class="method-name">medicalclick</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="servicemenu">
+                  </a> <!-- servicemenu -->
+                  <span class="method-name">servicemenu</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Testpkg.Hometest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="aboutbutton">
+                  </a> <!-- aboutbutton -->
+                  <span class="method-name">aboutbutton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="link">
+                  </a> <!-- link -->
+                  <span class="method-name">link</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logodisplay">
+                  </a> <!-- logodisplay -->
+                  <span class="method-name">logodisplay</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="titletest">
+                  </a> <!-- titletest -->
+                  <span class="method-name">titletest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="whatsappbutton">
+                  </a> <!-- whatsappbutton -->
+                  <span class="method-name">whatsappbutton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\hp\eclipse-workspace\JustDent\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Testpkg.Hometest&quot;/&gt;
+      &lt;class name=&quot;Testpkg.Abouttest&quot;/&gt;
+      &lt;class name=&quot;Testpkg.Servicetest&quot;/&gt;
+      &lt;class name=&quot;Testpkg.Medicaltourismtest&quot;/&gt;
+      &lt;class name=&quot;Testpkg.Blogtest&quot;/&gt;
+      &lt;class name=&quot;Testpkg.Contactustest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(25);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'servicemenu')
+data.setCell(0, 2, 'Testpkg.Servicetest')
+data.setCell(0, 3, 8984);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'contacttreatment')
+data.setCell(1, 2, 'Testpkg.Servicetest')
+data.setCell(1, 3, 6887);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'aboutbutton')
+data.setCell(2, 2, 'Testpkg.Hometest')
+data.setCell(2, 3, 6102);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'search')
+data.setCell(3, 2, 'Testpkg.Abouttest')
+data.setCell(3, 3, 3845);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'Lasertreatment')
+data.setCell(4, 2, 'Testpkg.Abouttest')
+data.setCell(4, 3, 3280);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'whatsappbutton')
+data.setCell(5, 2, 'Testpkg.Hometest')
+data.setCell(5, 3, 3083);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'contactclick')
+data.setCell(6, 2, 'Testpkg.Blogtest')
+data.setCell(6, 3, 2419);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'logodisplay')
+data.setCell(7, 2, 'Testpkg.Hometest')
+data.setCell(7, 3, 2260);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'medicalclick')
+data.setCell(8, 2, 'Testpkg.Servicetest')
+data.setCell(8, 3, 2241);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'serviceclick')
+data.setCell(9, 2, 'Testpkg.Abouttest')
+data.setCell(9, 3, 2180);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'blogpageclick')
+data.setCell(10, 2, 'Testpkg.Servicetest')
+data.setCell(10, 3, 2155);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'contactphone')
+data.setCell(11, 2, 'Testpkg.Contactustest')
+data.setCell(11, 3, 2130);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'link')
+data.setCell(12, 2, 'Testpkg.Hometest')
+data.setCell(12, 3, 2118);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'Contacttext')
+data.setCell(13, 2, 'Testpkg.Contactustest')
+data.setCell(13, 3, 2101);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'titletest')
+data.setCell(14, 2, 'Testpkg.Abouttest')
+data.setCell(14, 3, 2099);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'titletest')
+data.setCell(15, 2, 'Testpkg.Hometest')
+data.setCell(15, 3, 2094);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'Lasertextdetails')
+data.setCell(16, 2, 'Testpkg.Abouttest')
+data.setCell(16, 3, 2076);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'RootcanalTitiletext')
+data.setCell(17, 2, 'Testpkg.Servicetest')
+data.setCell(17, 3, 2069);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'Emailcontact')
+data.setCell(18, 2, 'Testpkg.Servicetest')
+data.setCell(18, 3, 2067);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'Contactaddress')
+data.setCell(19, 2, 'Testpkg.Contactustest')
+data.setCell(19, 3, 2054);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'Medicaltitletest')
+data.setCell(20, 2, 'Testpkg.Medicaltourismtest')
+data.setCell(20, 3, 2040);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'Blogurrlverification')
+data.setCell(21, 2, 'Testpkg.Blogtest')
+data.setCell(21, 3, 2039);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'Blogtitletest')
+data.setCell(22, 2, 'Testpkg.Blogtest')
+data.setCell(22, 3, 2033);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'titletest')
+data.setCell(23, 2, 'Testpkg.Contactustest')
+data.setCell(23, 3, 2031);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'Medicalurrlverification')
+data.setCell(24, 2, 'Testpkg.Medicaltourismtest')
+data.setCell(24, 3, 2030);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">10 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Testpkg.Contactustest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">teardown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Testpkg.Medicaltourismtest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">teardown</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Testpkg.Blogtest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">teardown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Testpkg.Abouttest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">teardown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Testpkg.Servicetest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">teardown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Hometest</div> <!-- chronological-class-name -->
+              <div class="configuration-test before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-test before -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Hometest.titletest() throws java.lang.Exception)</span>
+                <span class="method-start">39298 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">titletest</span>
+                <span class="method-start">39635 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=titletest status=SUCCESS method=Hometest.titletest()[pri:1, instance:Testpkg.Homete...)</span>
+                <span class="method-start">41741 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Hometest.logodisplay() throws java.lang.Exception)</span>
+                <span class="method-start">41762 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">logodisplay</span>
+                <span class="method-start">41765 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=logodisplay status=SUCCESS method=Hometest.logodisplay()[pri:2, instance:Testpkg.Ho...)</span>
+                <span class="method-start">44038 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Hometest.link() throws java.lang.Exception)</span>
+                <span class="method-start">44063 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">link</span>
+                <span class="method-start">44074 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=link status=SUCCESS method=Hometest.link()[pri:3, instance:Testpkg.Hometest@2679484...)</span>
+                <span class="method-start">46195 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Hometest.whatsappbutton() throws java.lang.Exception)</span>
+                <span class="method-start">46205 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">whatsappbutton</span>
+                <span class="method-start">46209 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=whatsappbutton status=SUCCESS method=Hometest.whatsappbutton()[pri:4, instance:Test...)</span>
+                <span class="method-start">49295 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Hometest.aboutbutton())</span>
+                <span class="method-start">49299 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">aboutbutton</span>
+                <span class="method-start">49306 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=aboutbutton status=SUCCESS method=Hometest.aboutbutton()[pri:5, instance:Testpkg.Ho...)</span>
+                <span class="method-start">55419 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Abouttest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Abouttest.titletest() throws java.lang.Exception)</span>
+                <span class="method-start">55426 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">titletest</span>
+                <span class="method-start">55445 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=titletest status=FAILURE method=Abouttest.titletest()[pri:1, instance:Testpkg.About...)</span>
+                <span class="method-start">57551 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Abouttest.search() throws java.lang.Exception)</span>
+                <span class="method-start">57555 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">search</span>
+                <span class="method-start">57561 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=search status=SUCCESS method=Abouttest.search()[pri:2, instance:Testpkg.Abouttest@4...)</span>
+                <span class="method-start">61409 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Abouttest.Lasertreatment() throws java.lang.Exception)</span>
+                <span class="method-start">61423 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Lasertreatment</span>
+                <span class="method-start">61430 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Lasertreatment status=SUCCESS method=Abouttest.Lasertreatment()[pri:3, instance:Tes...)</span>
+                <span class="method-start">64712 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Abouttest.Lasertextdetails() throws java.lang.Exception)</span>
+                <span class="method-start">64723 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Lasertextdetails</span>
+                <span class="method-start">64726 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Lasertextdetails status=SUCCESS method=Abouttest.Lasertextdetails()[pri:4, instance...)</span>
+                <span class="method-start">66805 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Abouttest.serviceclick() throws java.lang.Exception)</span>
+                <span class="method-start">66808 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">serviceclick</span>
+                <span class="method-start">66810 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=serviceclick status=SUCCESS method=Abouttest.serviceclick()[pri:5, instance:Testpkg...)</span>
+                <span class="method-start">68992 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Servicetest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.servicemenu() throws java.lang.Exception)</span>
+                <span class="method-start">68994 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">servicemenu</span>
+                <span class="method-start">69004 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=servicemenu status=SUCCESS method=Servicetest.servicemenu()[pri:1, instance:Testpkg...)</span>
+                <span class="method-start">77990 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.RootcanalTitiletext() throws java.lang.Exception)</span>
+                <span class="method-start">77993 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">RootcanalTitiletext</span>
+                <span class="method-start">78000 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=RootcanalTitiletext status=SUCCESS method=Servicetest.RootcanalTitiletext()[pri:2, ...)</span>
+                <span class="method-start">80071 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.contacttreatment() throws java.lang.Exception)</span>
+                <span class="method-start">80073 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">contacttreatment</span>
+                <span class="method-start">80076 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=contacttreatment status=SUCCESS method=Servicetest.contacttreatment()[pri:3, instan...)</span>
+                <span class="method-start">86967 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.Emailcontact() throws java.lang.Exception)</span>
+                <span class="method-start">86973 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Emailcontact</span>
+                <span class="method-start">86979 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Emailcontact status=SUCCESS method=Servicetest.Emailcontact()[pri:4, instance:Testp...)</span>
+                <span class="method-start">89051 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.medicalclick() throws java.lang.Exception)</span>
+                <span class="method-start">89055 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">medicalclick</span>
+                <span class="method-start">89063 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=medicalclick status=SUCCESS method=Servicetest.medicalclick()[pri:5, instance:Testp...)</span>
+                <span class="method-start">91307 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Servicetest.blogpageclick() throws java.lang.Exception)</span>
+                <span class="method-start">91314 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">blogpageclick</span>
+                <span class="method-start">91317 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=blogpageclick status=SUCCESS method=Servicetest.blogpageclick()[pri:6, instance:Tes...)</span>
+                <span class="method-start">93476 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Medicaltourismtest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Medicaltourismtest.Medicalurrlverification() throws java.lang.Exception)</span>
+                <span class="method-start">93479 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Medicalurrlverification</span>
+                <span class="method-start">93481 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Medicalurrlverification status=SUCCESS method=Medicaltourismtest.Medicalurrlverific...)</span>
+                <span class="method-start">95516 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Medicaltourismtest.Medicaltitletest() throws java.lang.Exception)</span>
+                <span class="method-start">95522 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Medicaltitletest</span>
+                <span class="method-start">95529 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Medicaltitletest status=FAILURE method=Medicaltourismtest.Medicaltitletest()[pri:2,...)</span>
+                <span class="method-start">97586 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Blogtest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Blogtest.Blogurrlverification() throws java.lang.Exception)</span>
+                <span class="method-start">97595 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Blogurrlverification</span>
+                <span class="method-start">97599 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Blogurrlverification status=SUCCESS method=Blogtest.Blogurrlverification()[pri:1, i...)</span>
+                <span class="method-start">99645 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Blogtest.Blogtitletest() throws java.lang.Exception)</span>
+                <span class="method-start">99651 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Blogtitletest</span>
+                <span class="method-start">99661 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Blogtitletest status=FAILURE method=Blogtest.Blogtitletest()[pri:2, instance:Testpk...)</span>
+                <span class="method-start">101701 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Blogtest.contactclick() throws java.lang.Exception)</span>
+                <span class="method-start">101704 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">contactclick</span>
+                <span class="method-start">101708 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=contactclick status=SUCCESS method=Blogtest.contactclick()[pri:2, instance:Testpkg....)</span>
+                <span class="method-start">104129 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Contactustest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Contactustest.titletest() throws java.lang.Exception)</span>
+                <span class="method-start">104132 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">titletest</span>
+                <span class="method-start">104134 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=titletest status=SUCCESS method=Contactustest.titletest()[pri:1, instance:Testpkg.C...)</span>
+                <span class="method-start">106168 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Contactustest.Contactaddress() throws java.lang.Exception)</span>
+                <span class="method-start">106173 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Contactaddress</span>
+                <span class="method-start">106175 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Contactaddress status=SUCCESS method=Contactustest.Contactaddress()[pri:2, instance...)</span>
+                <span class="method-start">108232 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Contactustest.Contacttext() throws java.lang.Exception)</span>
+                <span class="method-start">108233 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Contacttext</span>
+                <span class="method-start">108235 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=Contacttext status=SUCCESS method=Contactustest.Contacttext()[pri:2, instance:Testp...)</span>
+                <span class="method-start">110344 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd(public void Testpkg.Contactustest.contactphone() throws java.lang.Exception)</span>
+                <span class="method-start">110351 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">contactphone</span>
+                <span class="method-start">110359 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftmethod([TestResult name=contactphone status=SUCCESS method=Contactustest.contactphone()[pri:3, instance:Tes...)</span>
+                <span class="method-start">112491 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Testpkg.Hometest</div> <!-- chronological-class-name -->
+              <div class="configuration-test after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">112493 ms</span>
+              </div> <!-- configuration-test after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

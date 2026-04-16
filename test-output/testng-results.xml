@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="25" passed="22" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-16T08:33:30 IST" name="Suite" finished-at="2026-04-16T08:35:24 IST" duration-ms="114107">
+    <groups>
+    </groups>
+    <test started-at="2026-04-16T08:33:30 IST" name="Test" finished-at="2026-04-16T08:35:24 IST" duration-ms="114107">
+      <class name="Testpkg.Contactustest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:14 IST" name="mthd" finished-at="2026-04-16T08:35:14 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Contactustest.titletest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="titletest()[pri:1, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:14 IST" name="titletest" finished-at="2026-04-16T08:35:16 IST" duration-ms="2031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titletest -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:16 IST" name="aftmethod" finished-at="2026-04-16T08:35:16 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titletest status=SUCCESS method=Contactustest.titletest()[pri:1, instance:Testpkg.Contactustest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:16 IST" name="mthd" finished-at="2026-04-16T08:35:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Contactustest.Contactaddress() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Contactaddress()[pri:2, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:16 IST" name="Contactaddress" finished-at="2026-04-16T08:35:18 IST" duration-ms="2054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Contactaddress -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:18 IST" name="aftmethod" finished-at="2026-04-16T08:35:18 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Contactaddress status=SUCCESS method=Contactustest.Contactaddress()[pri:2, instance:Testpkg.Contactustest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:18 IST" name="mthd" finished-at="2026-04-16T08:35:18 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Contactustest.Contacttext() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Contacttext()[pri:2, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:18 IST" name="Contacttext" finished-at="2026-04-16T08:35:20 IST" duration-ms="2101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Contacttext -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:20 IST" name="aftmethod" finished-at="2026-04-16T08:35:20 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Contacttext status=SUCCESS method=Contactustest.Contacttext()[pri:2, instance:Testpkg.Contactustest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:20 IST" name="mthd" finished-at="2026-04-16T08:35:20 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Contactustest.contactphone() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="contactphone()[pri:3, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:20 IST" name="contactphone" finished-at="2026-04-16T08:35:22 IST" duration-ms="2130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactphone -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Contactustest@fbd1f6]" started-at="2026-04-16T08:35:22 IST" name="aftmethod" finished-at="2026-04-16T08:35:22 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=contactphone status=SUCCESS method=Contactustest.contactphone()[pri:3, instance:Testpkg.Contactustest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+      </class> <!-- Testpkg.Contactustest -->
+      <class name="Testpkg.Abouttest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:25 IST" name="mthd" finished-at="2026-04-16T08:34:25 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Abouttest.titletest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="titletest()[pri:1, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:25 IST" name="titletest" finished-at="2026-04-16T08:34:28 IST" duration-ms="2099" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [About Us] but found [Blog]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [About Us] but found [Blog]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at Pagepkg.Aboutpage.abouttext(Aboutpage.java:37)
+at Testpkg.Abouttest.titletest(Abouttest.java:14)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titletest -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:28 IST" name="aftmethod" finished-at="2026-04-16T08:34:28 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titletest status=FAILURE method=Abouttest.titletest()[pri:1, instance:Testpkg.Abouttest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:28 IST" name="mthd" finished-at="2026-04-16T08:34:28 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Abouttest.search() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="search()[pri:2, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:28 IST" name="search" finished-at="2026-04-16T08:34:31 IST" duration-ms="3845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- search -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:31 IST" name="aftmethod" finished-at="2026-04-16T08:34:31 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=search status=SUCCESS method=Abouttest.search()[pri:2, instance:Testpkg.Abouttest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:31 IST" name="mthd" finished-at="2026-04-16T08:34:31 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Abouttest.Lasertreatment() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Lasertreatment()[pri:3, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:31 IST" name="Lasertreatment" finished-at="2026-04-16T08:34:35 IST" duration-ms="3280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Lasertreatment -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:35 IST" name="aftmethod" finished-at="2026-04-16T08:34:35 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Lasertreatment status=SUCCESS method=Abouttest.Lasertreatment()[pri:3, instance:Testpkg.Abouttest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:35 IST" name="mthd" finished-at="2026-04-16T08:34:35 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Abouttest.Lasertextdetails() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Lasertextdetails()[pri:4, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:35 IST" name="Lasertextdetails" finished-at="2026-04-16T08:34:37 IST" duration-ms="2076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Lasertextdetails -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:37 IST" name="aftmethod" finished-at="2026-04-16T08:34:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Lasertextdetails status=SUCCESS method=Abouttest.Lasertextdetails()[pri:4, instance:Testpkg.Abouttest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:37 IST" name="mthd" finished-at="2026-04-16T08:34:37 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Abouttest.serviceclick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="serviceclick()[pri:5, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:37 IST" name="serviceclick" finished-at="2026-04-16T08:34:39 IST" duration-ms="2180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- serviceclick -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Abouttest@49438269]" started-at="2026-04-16T08:34:39 IST" name="aftmethod" finished-at="2026-04-16T08:34:39 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=serviceclick status=SUCCESS method=Abouttest.serviceclick()[pri:5, instance:Testpkg.Abouttest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+      </class> <!-- Testpkg.Abouttest -->
+      <class name="Testpkg.Hometest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:33:30 IST" name="setUp" finished-at="2026-04-16T08:34:08 IST" duration-ms="38211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:09 IST" name="mthd" finished-at="2026-04-16T08:34:10 IST" duration-ms="335" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Hometest.titletest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="titletest()[pri:1, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:10 IST" name="titletest" finished-at="2026-04-16T08:34:12 IST" duration-ms="2094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titletest -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:12 IST" name="aftmethod" finished-at="2026-04-16T08:34:12 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titletest status=SUCCESS method=Hometest.titletest()[pri:1, instance:Testpkg.Hometest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:12 IST" name="mthd" finished-at="2026-04-16T08:34:12 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Hometest.logodisplay() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="logodisplay()[pri:2, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:12 IST" name="logodisplay" finished-at="2026-04-16T08:34:14 IST" duration-ms="2260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logodisplay -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:14 IST" name="aftmethod" finished-at="2026-04-16T08:34:14 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logodisplay status=SUCCESS method=Hometest.logodisplay()[pri:2, instance:Testpkg.Hometest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:14 IST" name="mthd" finished-at="2026-04-16T08:34:14 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Hometest.link() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="link()[pri:3, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:14 IST" name="link" finished-at="2026-04-16T08:34:16 IST" duration-ms="2118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- link -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:16 IST" name="aftmethod" finished-at="2026-04-16T08:34:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=link status=SUCCESS method=Hometest.link()[pri:3, instance:Testpkg.Hometest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:16 IST" name="mthd" finished-at="2026-04-16T08:34:16 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Hometest.whatsappbutton() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="whatsappbutton()[pri:4, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:16 IST" name="whatsappbutton" finished-at="2026-04-16T08:34:19 IST" duration-ms="3083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- whatsappbutton -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:19 IST" name="aftmethod" finished-at="2026-04-16T08:34:19 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=whatsappbutton status=SUCCESS method=Hometest.whatsappbutton()[pri:4, instance:Testpkg.Hometest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:19 IST" name="mthd" finished-at="2026-04-16T08:34:19 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Hometest.aboutbutton()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="aboutbutton()[pri:5, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:19 IST" name="aboutbutton" finished-at="2026-04-16T08:34:25 IST" duration-ms="6102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutbutton -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:34:25 IST" name="aftmethod" finished-at="2026-04-16T08:34:25 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=aboutbutton status=SUCCESS method=Hometest.aboutbutton()[pri:5, instance:Testpkg.Hometest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Testpkg.Hometest@26794848]" started-at="2026-04-16T08:35:22 IST" name="teardown" finished-at="2026-04-16T08:35:24 IST" duration-ms="1554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Testpkg.Hometest -->
+      <class name="Testpkg.Blogtest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:08 IST" name="mthd" finished-at="2026-04-16T08:35:08 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Blogtest.Blogurrlverification() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Blogurrlverification()[pri:1, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:08 IST" name="Blogurrlverification" finished-at="2026-04-16T08:35:10 IST" duration-ms="2039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Blogurrlverification -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:10 IST" name="aftmethod" finished-at="2026-04-16T08:35:10 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Blogurrlverification status=SUCCESS method=Blogtest.Blogurrlverification()[pri:1, instance:Testpkg.Blogtest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:10 IST" name="mthd" finished-at="2026-04-16T08:35:10 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Blogtest.Blogtitletest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Blogtitletest()[pri:2, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:10 IST" name="Blogtitletest" finished-at="2026-04-16T08:35:12 IST" duration-ms="2033" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected:<Contact us – Just Dental | find more reasons to smile> but was:<Blog | find more reasons to smile – multispeciality dental clinic and orthodontic centre>]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected:<Contact us – Just Dental | find more reasons to smile> but was:<Blog | find more reasons to smile – multispeciality dental clinic and orthodontic centre>
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:115)
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:125)
+at Testpkg.Blogtest.Blogtitletest(Blogtest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Blogtitletest -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:12 IST" name="aftmethod" finished-at="2026-04-16T08:35:12 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Blogtitletest status=FAILURE method=Blogtest.Blogtitletest()[pri:2, instance:Testpkg.Blogtest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:12 IST" name="mthd" finished-at="2026-04-16T08:35:12 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Blogtest.contactclick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="contactclick()[pri:2, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:12 IST" name="contactclick" finished-at="2026-04-16T08:35:14 IST" duration-ms="2419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactclick -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Blogtest@55fe41ea]" started-at="2026-04-16T08:35:14 IST" name="aftmethod" finished-at="2026-04-16T08:35:14 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=contactclick status=SUCCESS method=Blogtest.contactclick()[pri:2, instance:Testpkg.Blogtest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+      </class> <!-- Testpkg.Blogtest -->
+      <class name="Testpkg.Medicaltourismtest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:03 IST" name="mthd" finished-at="2026-04-16T08:35:03 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Medicaltourismtest.Medicalurrlverification() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Medicalurrlverification()[pri:1, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:03 IST" name="Medicalurrlverification" finished-at="2026-04-16T08:35:05 IST" duration-ms="2030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Medicalurrlverification -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:05 IST" name="aftmethod" finished-at="2026-04-16T08:35:05 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Medicalurrlverification status=SUCCESS method=Medicaltourismtest.Medicalurrlverification()[pri:1, instance:Testpkg.Medicaltourismtest@1c1bbc4e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:05 IST" name="mthd" finished-at="2026-04-16T08:35:06 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Medicaltourismtest.Medicaltitletest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Medicaltitletest()[pri:2, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:06 IST" name="Medicaltitletest" finished-at="2026-04-16T08:35:08 IST" duration-ms="2040" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected:<Contact us – Just Dental | find more reasons to smile> but was:<MedicalTourism | find more reasons to smile – multispeciality dental clinic and orthodontic centre>]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected:<Contact us – Just Dental | find more reasons to smile> but was:<MedicalTourism | find more reasons to smile – multispeciality dental clinic and orthodontic centre>
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:115)
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:125)
+at Testpkg.Medicaltourismtest.Medicaltitletest(Medicaltourismtest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Medicaltitletest -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Medicaltourismtest@1c1bbc4e]" started-at="2026-04-16T08:35:08 IST" name="aftmethod" finished-at="2026-04-16T08:35:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Medicaltitletest status=FAILURE method=Medicaltourismtest.Medicaltitletest()[pri:2, instance:Testpkg.Medicaltourismtest@1c1bbc4e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+      </class> <!-- Testpkg.Medicaltourismtest -->
+      <class name="Testpkg.Servicetest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:39 IST" name="mthd" finished-at="2026-04-16T08:34:39 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.servicemenu() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="servicemenu()[pri:1, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:39 IST" name="servicemenu" finished-at="2026-04-16T08:34:48 IST" duration-ms="8984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- servicemenu -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:48 IST" name="aftmethod" finished-at="2026-04-16T08:34:48 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=servicemenu status=SUCCESS method=Servicetest.servicemenu()[pri:1, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:48 IST" name="mthd" finished-at="2026-04-16T08:34:48 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.RootcanalTitiletext() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="RootcanalTitiletext()[pri:2, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:48 IST" name="RootcanalTitiletext" finished-at="2026-04-16T08:34:50 IST" duration-ms="2069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RootcanalTitiletext -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:50 IST" name="aftmethod" finished-at="2026-04-16T08:34:50 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=RootcanalTitiletext status=SUCCESS method=Servicetest.RootcanalTitiletext()[pri:2, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:50 IST" name="mthd" finished-at="2026-04-16T08:34:50 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.contacttreatment() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="contacttreatment()[pri:3, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:50 IST" name="contacttreatment" finished-at="2026-04-16T08:34:57 IST" duration-ms="6887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contacttreatment -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:57 IST" name="aftmethod" finished-at="2026-04-16T08:34:57 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=contacttreatment status=SUCCESS method=Servicetest.contacttreatment()[pri:3, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:57 IST" name="mthd" finished-at="2026-04-16T08:34:57 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.Emailcontact() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="Emailcontact()[pri:4, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:57 IST" name="Emailcontact" finished-at="2026-04-16T08:34:59 IST" duration-ms="2067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Emailcontact -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:59 IST" name="aftmethod" finished-at="2026-04-16T08:34:59 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Emailcontact status=SUCCESS method=Servicetest.Emailcontact()[pri:4, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:59 IST" name="mthd" finished-at="2026-04-16T08:34:59 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.medicalclick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="medicalclick()[pri:5, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:34:59 IST" name="medicalclick" finished-at="2026-04-16T08:35:01 IST" duration-ms="2241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- medicalclick -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:35:01 IST" name="aftmethod" finished-at="2026-04-16T08:35:01 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=medicalclick status=SUCCESS method=Servicetest.medicalclick()[pri:5, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:35:01 IST" name="mthd" finished-at="2026-04-16T08:35:01 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.Servicetest.blogpageclick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="blogpageclick()[pri:6, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:35:01 IST" name="blogpageclick" finished-at="2026-04-16T08:35:03 IST" duration-ms="2155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- blogpageclick -->
+        <test-method is-config="true" signature="aftmethod(org.testng.ITestResult)[pri:0, instance:Testpkg.Servicetest@ba2f4ec]" started-at="2026-04-16T08:35:03 IST" name="aftmethod" finished-at="2026-04-16T08:35:03 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=blogpageclick status=SUCCESS method=Servicetest.blogpageclick()[pri:6, instance:Testpkg.Servicetest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmethod -->
+      </class> <!-- Testpkg.Servicetest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
